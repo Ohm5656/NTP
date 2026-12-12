@@ -8,11 +8,13 @@ import { cn } from "./ui/utils";
 interface ProjectGalleryGridProps {
   projects: Project[];
   className?: string;
+  eagerImageCount?: number;
 }
 
 export function ProjectGalleryGrid({
   projects,
   className,
+  eagerImageCount = 3,
 }: ProjectGalleryGridProps) {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
@@ -28,7 +30,7 @@ export function ProjectGalleryGrid({
           <ProjectCard
             key={project.id}
             project={project}
-            index={index}
+            loading={index < eagerImageCount ? "eager" : "lazy"}
             onClick={setSelectedProject}
           />
         ))}

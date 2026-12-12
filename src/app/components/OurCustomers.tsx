@@ -68,7 +68,7 @@ export function OurCustomers() {
         src={logo.src}
         alt={logo.name}
         className="h-35 w-auto object-contain"
-        loading="eager"
+        loading="lazy"
       />
     </motion.div>
   ))}

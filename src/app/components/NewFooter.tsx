@@ -175,6 +175,8 @@ export function NewFooter() {
                     src={logo}
                     alt="NTP Electric and Engineering"
                     className="h-16 w-auto"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
 

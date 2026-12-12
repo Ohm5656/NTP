@@ -6,13 +6,13 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 interface ProjectCardProps {
   project: Project;
-  index: number;
+  loading: "eager" | "lazy";
   onClick: (project: Project) => void;
 }
 
 export function ProjectCard({
   project,
-  index,
+  loading,
   onClick,
 }: ProjectCardProps) {
   return (
@@ -45,7 +45,7 @@ export function ProjectCard({
             src={project.coverImage}
             alt={project.titleTh}
             className="h-full w-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.04]"
-            loading={index < 3 ? "eager" : "lazy"}
+            loading={loading}
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/10 to-transparent" />

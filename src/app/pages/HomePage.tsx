@@ -259,7 +259,7 @@ const featuredProjects = featuredProjectIds
           src={myImage}
           alt="Modern Engineering"
           className="w-full h-full object-cover"
-          loading="eager"
+          loading="lazy"
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent" />
@@ -391,6 +391,7 @@ const featuredProjects = featuredProjectIds
           <ProjectGalleryGrid
             projects={featuredProjects}
             className="mb-16"
+            eagerImageCount={0}
           />
 
           <motion.div
