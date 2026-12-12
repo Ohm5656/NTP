@@ -1,8 +1,5 @@
-import { useState } from "react";
-
 import { Project } from "../../data/projects";
 import { ProjectCard } from "./ProjectCard";
-import { ProjectGalleryModal } from "./ProjectGalleryModal";
 import { cn } from "./ui/utils";
 
 interface ProjectGalleryGridProps {
@@ -16,8 +13,6 @@ export function ProjectGalleryGrid({
   className,
   eagerImageCount = 3,
 }: ProjectGalleryGridProps) {
-  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-
   return (
     <>
       <div
@@ -31,20 +26,9 @@ export function ProjectGalleryGrid({
             key={project.id}
             project={project}
             loading={index < eagerImageCount ? "eager" : "lazy"}
-            onClick={setSelectedProject}
           />
         ))}
       </div>
-
-      <ProjectGalleryModal
-        open={selectedProject !== null}
-        project={selectedProject}
-        onOpenChange={(nextOpen) => {
-          if (!nextOpen) {
-            setSelectedProject(null);
-          }
-        }}
-      />
     </>
   );
 }
