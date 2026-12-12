@@ -12,6 +12,7 @@ import {
 import { useNavigate } from "react-router-dom";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import myImage from "../../assets/picture_2.jpg";
+import heroImage from "../../assets/company-hero.jpg";
 
 export function AboutPage() {
   const navigate = useNavigate();
@@ -77,15 +78,15 @@ const values = [
       <section className="relative overflow-hidden bg-[#1a3a6b] py-24 md:py-28">
         <div className="absolute inset-0 opacity-100">
           <ImageWithFallback
-            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2070&auto=format&fit=crop"
-            alt="Background"
+            src={heroImage}
+            alt=""
             className="w-full h-full object-cover"
             loading="eager"
             fetchPriority="high"
           />
         </div>
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1a3a6b]/95 to-[#1a3a6b]/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1a3a6b]/90 to-[#1a3a6b]/70" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
