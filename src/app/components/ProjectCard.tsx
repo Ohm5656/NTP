@@ -35,10 +35,10 @@ export function ProjectCard({ project, loading }: ProjectCardProps) {
           <span>{project.locationTh ?? project.location ?? "ประเทศไทย"}</span>
         </div>
 
-        <h3 className="mb-3 line-clamp-2 text-xl font-bold leading-snug text-[#1a3a6b] sm:text-[22px]">
+        <h3 className="mb-3 text-lg font-bold leading-7 text-[#1a3a6b] sm:text-xl">
           {project.titleTh}
         </h3>
-        <p className="mb-5 line-clamp-3 flex-1 text-sm leading-7 text-gray-600 sm:text-[15px]">
+        <p className="mb-6 flex-1 text-sm leading-7 text-gray-600 sm:text-[15px]">
           {project.descriptionTh}
         </p>
 
