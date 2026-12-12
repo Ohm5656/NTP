@@ -388,11 +388,11 @@ export function ContactPage() {
                     <div>
                       <h4 className="font-semibold text-gray-900 mb-1">ที่อยู่</h4>
                       <p className="text-gray-600 leading-relaxed">
-                        333/51 หมู่ 19
+                        เลขที่ 107/83 หมู่ 12
                         <br />
-                        ตำบลบางพลีใหญ่ อำเภอบางพลี
+                        ต.บางปลา อ.บางพลี
                         <br />
-                        สมุทรปราการ 10540
+                        จ.สมุทรปราการ 10540
                       </p>
                     </div>
                   </div>

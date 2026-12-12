@@ -218,7 +218,7 @@ export function NewFooter() {
                   <div className="flex items-start gap-3 text-white/80">
                     <MapPin size={18} className="flex-shrink-0 mt-0.5" />
                     <span>
-                      333/51 หมู่ 19 ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ 10540
+                      เลขที่ 107/83 หมู่ 12 ต.บางปลา อ.บางพลี จ.สมุทรปราการ 10540
                     </span>
                   </div>
                 </div>
