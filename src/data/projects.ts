@@ -193,6 +193,27 @@ const projectGallerySets = {
   ],
 } as const;
 
+// Selected card covers; keep these independent from each project's gallery order.
+const projectCoverImages: Record<number, string> = {
+  1: "/projects/id1/2.jpg",
+  2: "/projects/id2/1.jpg",
+  3: "/projects/id3/4.jpg",
+  4: "/projects/id4/2.jpg",
+  5: "/projects/id5/1.jpg",
+  6: "/projects/id6/3.jpg",
+  7: "/projects/id7/7.jpg",
+  8: "/projects/id8/3.jpg",
+  9: "/projects/id9/8.jpg",
+  10: "/projects/id10/1.jpg",
+  11: "/projects/id11/8.jpg",
+  12: "/projects/id12/5.jpg",
+  13: "/projects/id13/11.jpg",
+  14: "/projects/id14/8.jpg",
+  15: "/projects/id15/8.jpg",
+  16: "/projects/id16/7.jpg",
+  17: "/projects/id17/7.jpg",
+};
+
 export const projects: Project[] = [
   {
     id: 17,
@@ -200,7 +221,7 @@ export const projects: Project[] = [
     titleTh: "ห้องเก็บสินค้าอุณหภูมิ -25°C Plant 3 บริษัท ปิติ ฟู้ดส์ วังน้อย",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project17[0],
+    coverImage: projectCoverImages[17],
     images: [...projectGallerySets.project17],
     description:
       "Electrical and refrigeration system works for -25°C cold storage room at Plant 3 of Piti Foods Wang Noi.",
@@ -215,7 +236,7 @@ export const projects: Project[] = [
     titleTh: "คลังเก็บสินค้าอุณหภูมิ -25°C Plant 2 บริษัท โกลบอล ฟิส จำกัด",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project16[0],
+    coverImage: projectCoverImages[16],
     images: [...projectGallerySets.project16],
     description:
       "Electrical and refrigeration system works for -25°C cold storage room at Plant 2 of Global Fish Co., Ltd.",
@@ -230,7 +251,7 @@ export const projects: Project[] = [
   titleTh: "งานติดตั้งระบบเครื่องทำความเย็น บริษัท อาร์ทออฟเบคกิ้ง จำกัด",
   category: "Refrigeration System",
   categoryTh: "ระบบทำความเย็น",
-  coverImage: projectGallerySets.project15[0],
+  coverImage: projectCoverImages[15],
   images: [...projectGallerySets.project15],
   description:
     "Installation works for refrigeration support systems and related electrical systems for Art of Baking Co., Ltd.",
@@ -245,7 +266,7 @@ export const projects: Project[] = [
     titleTh: "ห้อง Chill บริษัท อิโตแฮม เบทาโกร ลพบุรี",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project14[0],
+    coverImage: projectCoverImages[14],
     images: [...projectGallerySets.project14],
     description:
       "Electrical and refrigeration system works for chill room at Itoham Betagro Lopburi.",
@@ -260,7 +281,7 @@ export const projects: Project[] = [
     titleTh: "ตู้คอนโทรลสำหรับ Tunnel Freezer และ Hardening Freezer บริษัท โกลเด้น ซีฟู้ด อินเตอร์เนชั่นแนล",
     category: "Control Panel",
     categoryTh: "ตู้คอนโทรล",
-    coverImage: projectGallerySets.project13[0],
+    coverImage: projectCoverImages[13],
     images: [...projectGallerySets.project13],
     description:
       "Design and installation of control panel for tunnel freezer and hardening freezer systems.",
@@ -275,7 +296,7 @@ export const projects: Project[] = [
     titleTh: "ห้อง Airblast Freezer บริษัท สุรพล นิชิเร สาขาเทพารักษ์",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project12[0],
+    coverImage: projectCoverImages[12],
     images: [...projectGallerySets.project12],
     description:
       "Electrical and refrigeration system works for airblast freezer room at Surapon Nichirei Thepharak.",
@@ -290,7 +311,7 @@ export const projects: Project[] = [
     titleTh: "ปรับปรุงตู้คอนโทรลระบบเครื่องทำความเย็น โรงงาน CPF มีนบุรี 1",
     category: "Control Panel",
     categoryTh: "ตู้คอนโทรล",
-    coverImage: projectGallerySets.project11[0],
+    coverImage: projectCoverImages[11],
     images: [...projectGallerySets.project11],
     description:
       "Renovation and upgrade of refrigeration control panel system for CPF Minburi Plant 1.",
@@ -305,7 +326,7 @@ export const projects: Project[] = [
     titleTh: "ระบบปรับอากาศ PO4 บริษัท โชติวัฒน์อุตสาหกรรม อำเภอหาดใหญ่ จังหวัดสงขลา",
     category: "AHU & HVAC",
     categoryTh: "AHU และปรับอากาศ",
-    coverImage: projectGallerySets.project10[0],
+    coverImage: projectCoverImages[10],
     images: [...projectGallerySets.project10],
     description:
       "Electrical installation and control works for PO4 air conditioning system at Chotiwat Manufacturing in Hat Yai, Songkhla.",
@@ -320,7 +341,7 @@ export const projects: Project[] = [
     titleTh: "ระบบเครื่องทำความเย็น Rieckermann บริษัท สยาม ค้าแป้ง จำกัด",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project9[0],
+    coverImage: projectCoverImages[9],
     images: [...projectGallerySets.project9],
     description:
       "Electrical and control works for industrial refrigeration system by Rieckermann at Siam Flour Trading Co., Ltd.",
@@ -335,7 +356,7 @@ export const projects: Project[] = [
     titleTh: "งานปรับปรุงระบบ Screw Compressor โรงงาน CPF สระบุรี",
     category: "Maintenance & Improvement",
     categoryTh: "ปรับปรุงและบำรุงรักษา",
-    coverImage: projectGallerySets.project8[0],
+    coverImage: projectCoverImages[8],
     images: [...projectGallerySets.project8],
     description:
       "Improvement and upgrade of electrical and control systems for screw compressor equipment at CPF Saraburi.",
@@ -350,7 +371,7 @@ export const projects: Project[] = [
     titleTh: "ระบบ AHU โรงงาน CPF มีนบุรี 1",
     category: "AHU & HVAC",
     categoryTh: "AHU และปรับอากาศ",
-    coverImage: projectGallerySets.project7[0],
+    coverImage: projectCoverImages[7],
     images: [...projectGallerySets.project7],
     description:
       "Electrical installation and control system works for AHU system at CPF Minburi Plant 1.",
@@ -365,7 +386,7 @@ export const projects: Project[] = [
     titleTh: "ห้อง Chill และระบบปรับอากาศ บริษัท แหลมทองโปรตีนฟู้ดส์ สาขาอ้อมน้อย",
     category: "AHU & HVAC",
     categoryTh: "AHU และปรับอากาศ",
-    coverImage: projectGallerySets.project6[0],
+    coverImage: projectCoverImages[6],
     images: [...projectGallerySets.project6],
     description:
       "Electrical and control works for chill room and air conditioning systems at Laemthong Protein Foods Omnoi.",
@@ -380,7 +401,7 @@ export const projects: Project[] = [
     titleTh: "ระบบเครื่องทำความเย็น Crush Freezer บริษัท แหลมทองโพลทรี สาขาโคราช",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project5[0],
+    coverImage: projectCoverImages[5],
     images: [...projectGallerySets.project5],
     description:
       "Installation of refrigeration system for crush freezer application at Laemthong Poultry Korat.",
@@ -395,7 +416,7 @@ export const projects: Project[] = [
     titleTh: "ระบบห้อง Chill และ AHU โรงงานซีพีแรม ขอนแก่น",
     category: "AHU & HVAC",
     categoryTh: "AHU และปรับอากาศ",
-    coverImage: projectGallerySets.project4[0],
+    coverImage: projectCoverImages[4],
     images: [...projectGallerySets.project4],
     description:
       "Electrical installation and control works for chill room and AHU systems at CPRAM Khon Kaen plant.",
@@ -410,7 +431,7 @@ export const projects: Project[] = [
     titleTh: "ระบบเครื่องทำความเย็น บริษัท อาร์ทออฟเบคกิ้ง จำกัด",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project3[0],
+    coverImage: projectCoverImages[3],
     images: [...projectGallerySets.project3],
     description:
       "Installation of refrigeration electrical and control systems for food manufacturing operations.",
@@ -425,7 +446,7 @@ export const projects: Project[] = [
     titleTh: "ระบบเครื่องทำความเย็น บริษัท ควิซีน โซลูชั่น เอเชีย",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project2[0],
+    coverImage: projectCoverImages[2],
     images: [...projectGallerySets.project2],
     description:
       "Electrical and control system works for industrial refrigeration system at Cuisine Solutions Asia.",
@@ -440,7 +461,7 @@ export const projects: Project[] = [
     titleTh: "ระบบเครื่องทำความเย็น โรงงานซีพีแรม สาขาสุราษฎร์ธานี",
     category: "Refrigeration System",
     categoryTh: "ระบบทำความเย็น",
-    coverImage: projectGallerySets.project1[0],
+    coverImage: projectCoverImages[1],
     images: [...projectGallerySets.project1],
     description:
       "Design and installation of industrial refrigeration system for CPRAM Surat Thani plant.",
