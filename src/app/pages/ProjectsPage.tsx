@@ -17,7 +17,7 @@ export function ProjectsPage() {
             loading="eager"
             fetchPriority="high"
           />
-          <div className="absolute inset-0 bg-slate-50/85" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#cfe2fa]/90 via-[#a9cdf5]/84 to-[#cfe2fa]/90" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
