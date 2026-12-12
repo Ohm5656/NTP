@@ -17,7 +17,7 @@ export function ProjectsPage() {
             loading="eager"
             fetchPriority="high"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#cfe2fa]/90 via-[#a9cdf5]/84 to-[#cfe2fa]/90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1a3a6b]/90 to-[#1a3a6b]/70" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
@@ -25,7 +25,7 @@ export function ProjectsPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="mb-4 text-4xl font-bold text-[#1a3a6b] md:text-5xl"
+            className="mb-4 text-4xl font-bold text-white md:text-5xl"
           >
             ผลงานของเรา
           </motion.h1>
@@ -34,7 +34,7 @@ export function ProjectsPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="mx-auto max-w-5xl text-base leading-relaxed text-gray-600 sm:text-lg md:text-xl"
+            className="mx-auto max-w-5xl text-base leading-relaxed text-white/90 sm:text-lg md:text-xl"
           >
             รวมตัวอย่างผลงานโครงการด้านระบบไฟฟ้าและระบบควบคุมที่เราได้ดำเนินการในภาคอุตสาหกรรม
           </motion.p>
